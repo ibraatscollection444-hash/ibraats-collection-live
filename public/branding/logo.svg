@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" fill="none">
+  <defs>
+    <linearGradient id="icGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="50%" stop-color="#F5E7B2"/>
+      <stop offset="100%" stop-color="#996D12"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded luxury crest container -->
+  <rect x="2" y="2" width="36" height="36" rx="10" fill="#111827" stroke="url(#icGold)" stroke-width="1.5"/>
+  <!-- Elegant shopping bag / fashion silhouette -->
+  <path d="M14 15 C14 11.5 16.5 9 20 9 C23.5 9 26 11.5 26 15" stroke="url(#icGold)" stroke-width="1.75" stroke-linecap="round" fill="none"/>
+  <path d="M11 15 L29 15 L27.5 30 C27.5 31.1 26.6 32 25.5 32 L14.5 32 C13.4 32 12.5 31.1 12.5 30 Z" stroke="url(#icGold)" stroke-width="1.75" stroke-linejoin="round" fill="#1A202C"/>
+  <!-- Central Diamond / Sparkle -->
+  <path d="M20 20 L22 23.5 L20 27 L18 23.5 Z" fill="url(#icGold)"/>
+</svg>

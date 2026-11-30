@@ -1,0 +1,145 @@
+{
+  "channels": {
+    "appInbox": {
+      "enabled": true,
+      "autoReplyWithAi": true
+    },
+    "whatsapp": {
+      "enabled": true,
+      "businessPhoneDisplay": "8801639201444",
+      "phoneNumberId": "",
+      "accessToken": "",
+      "verifyToken": "ibraat_wa_ef8d246fad38",
+      "autoReplyWithAi": true,
+      "lastWebhookAt": "2026-11-18T20:19:08.362Z"
+    },
+    "messenger": {
+      "enabled": true,
+      "pageId": "",
+      "pageName": "Ibraat's Collection Official",
+      "pageUsername": "ibraatscollection",
+      "pageAccessToken": "",
+      "verifyToken": "ibraat_fb_1fc15e16d430",
+      "autoReplyWithAi": true,
+      "lastWebhookAt": "2026-11-18T20:19:37.938Z"
+    }
+  },
+  "threads": {
+    "app_test_verify": {
+      "id": "app_test_verify",
+      "channel": "app",
+      "customerName": "Test Shopper",
+      "customerPhone": "01700000001",
+      "lastMessageText": "আসসালামু আলাইকুম! আমি তাসনিয়া বলছি **Ibraat's Collection** থেকে। 😊\n\n**ঢাকার ভেতরে হোম ডেলিভারি তথ্য:**\n- **ডেলিভারি চার্জ:** মাত্র **৳৬০** (মিরপুর, উত্তরা, ধানমন্ডি, গুলশান, বাড্ডা, ভাটারাসহ ঢাকা সিটির ভেতরে)।\n- **ডেলিভারি সময়:** সাধারণত **২৪–৪৮ ঘণ্টার** মধ্যে পৌঁছে যাবে।\n- **ফ্রি ডেলিভারি অফার:**",
+      "lastMessageAt": "2026-11-18T20:19:08.320Z",
+      "lastMessageMs": 1795033148320,
+      "lastSender": "ai",
+      "unreadCount": 1,
+      "aiAutoReply": true,
+      "status": "open",
+      "messages": [
+        {
+          "id": "msg-c-1795033124748-881",
+          "threadId": "app_test_verify",
+          "sender": "customer",
+          "text": "ঢাকার ভিতরে হোম ডেলিভারি চার্জ কত এবং কি কি প্রোডাক্ট আছে?",
+          "channel": "app",
+          "timestamp": "2026-11-18T20:18:44.748Z",
+          "timestampMs": 1795033124748,
+          "deliveryStatus": "delivered"
+        },
+        {
+          "id": "msg-ai-1795033148320-193",
+          "threadId": "app_test_verify",
+          "sender": "ai",
+          "text": "আসসালামু আলাইকুম! আমি তাসনিয়া বলছি **Ibraat's Collection** থেকে। 😊\n\n**ঢাকার ভেতরে হোম ডেলিভারি তথ্য:**\n- **ডেলিভারি চার্জ:** মাত্র **৳৬০** (মিরপুর, উত্তরা, ধানমন্ডি, গুলশান, বাড্ডা, ভাটারাসহ ঢাকা সিটির ভেতরে)।\n- **ডেলিভারি সময়:** সাধারণত **২৪–৪৮ ঘণ্টার** মধ্যে পৌঁছে যাবে।\n- **ফ্রি ডেলিভারি অফার:** **৳৩,০০০ বা তার বেশি** অর্ডারে সম্পূর্ণ **ফ্রি হোম ডেলিভারি** পাবেন!\n- **পেমেন্ট:** ক্যাশ অন ডেলিভারি (পণ্য হাতে পেয়ে টাকা পরিশোধ করার সুবিধা রয়েছে)।\n\n**প্রোডাক্ট সম্পর্কে তথ্য:**\nদুঃখিত আপু/ভাইয়া, এই মুহূর্তে আমাদের অনলাইন লাইভ ক্যাটালগে কোনো প্রোডাক্ট আপলোড বা অ্যাক্টিভ দেখানো হচ্ছে না। খুব সম্ভবত আমাদের নতুন কালেকশন আপডেট বা স্টক রিস্টকের কাজ চলছে। \n\nআপনি যদি আমাদের শোরুমের লেটেস্ট কালেকশন সম্পর্কে জানতে চান বা সরাসরি অর্ডার/বুকিং দিতে চান, তাহলে অনুগ্রহ করে আমাদের হটলাইন নাম্বারে (**01639201444**) কল করতে পারেন অথবা আমাদের শপে ভিজিট করতে পারেন (**বসুমতি বাজার, ভাটারা, ঢাকা ১২১২**)। \n\nআপনি কি নির্দিষ্ট কোনো ধরনের পোশাক বা প্রোডাক্ট খুঁজছিলেন? জানালে আমি আমাদের টিমের সাথে কথা বলে আপনাকে সহযোগিতা করতে পারবো। 🌸",
+          "channel": "app",
+          "timestamp": "2026-11-18T20:19:08.320Z",
+          "timestampMs": 1795033148320,
+          "deliveryStatus": "delivered",
+          "matchedProductIds": [],
+          "createdOrder": null
+        }
+      ]
+    },
+    "wa_8801700000099": {
+      "id": "wa_8801700000099",
+      "channel": "whatsapp",
+      "externalUserId": "8801700000099",
+      "customerName": "Karim WA Test",
+      "customerPhone": "8801700000099",
+      "lastMessageText": "আসসালামু আলাইকুম! Ibraat's Collection-এ আপনাকে স্বাগতম। 😊 আমি তাসনিয়া, কীভাবে আপনাকে সাহায্য করতে পারি?\n\nঢাকার বাইরে (সাভার, গাজীপুর, নারায়ণগঞ্জসহ সারাদেশের ৬৪ জেলায়) হোম ডেলিভারি চার্জ **৳১২০** এবং ডেলিভারি সময় লাগে **২–৪ কর্মদিবস**।\n\n✨ তবে দারুণ একটি অফার আছে—**৳৩,০০০ বা তার বেশি** অর্ডারে পা",
+      "lastMessageAt": "2026-11-18T20:19:37.906Z",
+      "lastMessageMs": 1795033177906,
+      "lastSender": "ai",
+      "unreadCount": 1,
+      "aiAutoReply": true,
+      "status": "open",
+      "messages": [
+        {
+          "id": "msg-c-1795033148363-710",
+          "threadId": "wa_8801700000099",
+          "sender": "customer",
+          "text": "হাই, আমি হোয়াটসঅ্যাপ থেকে মেসেজ দিচ্ছি। ঢাকার বাইরে ডেলিভারি চার্জ কত?",
+          "channel": "whatsapp",
+          "timestamp": "2026-11-18T20:19:08.363Z",
+          "timestampMs": 1795033148363,
+          "externalMessageId": "wamid.TEST_1795033148358",
+          "deliveryStatus": "delivered"
+        },
+        {
+          "id": "msg-ai-1795033177906-228",
+          "threadId": "wa_8801700000099",
+          "sender": "ai",
+          "text": "আসসালামু আলাইকুম! Ibraat's Collection-এ আপনাকে স্বাগতম। 😊 আমি তাসনিয়া, কীভাবে আপনাকে সাহায্য করতে পারি?\n\nঢাকার বাইরে (সাভার, গাজীপুর, নারায়ণগঞ্জসহ সারাদেশের ৬৪ জেলায়) হোম ডেলিভারি চার্জ **৳১২০** এবং ডেলিভারি সময় লাগে **২–৪ কর্মদিবস**।\n\n✨ তবে দারুণ একটি অফার আছে—**৳৩,০০০ বা তার বেশি** অর্ডারে পাচ্ছেন **সম্পূর্ণ ফ্রি হোম ডেলিভারি**! আর সম্পূর্ণ **ক্যাশ অন ডেলিভারি (COD)** সুবিধা তো থাকছেই, অর্থাৎ পণ্য হাতে পেয়ে দেখে টাকা পরিশোধ করতে পারবেন।\n\nআপনি কোন জেলা থেকে অর্ডার করতে চাচ্ছেন এবং কী ধরনের প্রোডাক্ট খুঁজছেন, জানাবেন? আমি আনন্দের সাথে সাহায্য করছি! 💛",
+          "channel": "whatsapp",
+          "timestamp": "2026-11-18T20:19:37.906Z",
+          "timestampMs": 1795033177906,
+          "deliveryStatus": "saved_only",
+          "deliveryError": "WhatsApp Cloud API Phone Number ID বা Access Token যুক্ত করা হয়নি (শুধু অ্যাপ ইনবক্সে সেভ হয়েছে)।",
+          "matchedProductIds": [],
+          "createdOrder": null
+        }
+      ]
+    },
+    "fb_test_psid_99": {
+      "id": "fb_test_psid_99",
+      "channel": "messenger",
+      "externalUserId": "test_psid_99",
+      "customerName": "Messenger User (sid_99)",
+      "lastMessageText": "আসসালামু আলাইকুম আপু/ভাইয়া! স্বাগতম Ibraat's Collection-এ। 😊\n\nদুঃখিত, এই মুহূর্তে আমাদের লাইভ অনলাইন ক্যাটালগে পাঞ্জাবি বা শাড়ির কোনো স্টক দেখাচ্ছে না (সম্ভবত নতুন কালেকশন আপডেট হচ্ছে)। \n\nআপনি যদি জরুরি ভিত্তিতে বা সরাসরি স্টোর থেকে কোনো পাঞ্জাবি বা শাড়ি সম্পর্কে জানতে চান, তাহলে আমাদের স্টোর হটলা",
+      "lastMessageAt": "2026-11-18T20:19:48.533Z",
+      "lastMessageMs": 1795033188533,
+      "lastSender": "ai",
+      "unreadCount": 1,
+      "aiAutoReply": true,
+      "status": "open",
+      "messages": [
+        {
+          "id": "msg-c-1795033177938-486",
+          "threadId": "fb_test_psid_99",
+          "sender": "customer",
+          "text": "হ্যালো, ফেসবুক মেসেঞ্জার থেকে বলছি। পাঞ্জাবি বা শাড়ি কি আছে?",
+          "channel": "messenger",
+          "timestamp": "2026-11-18T20:19:37.938Z",
+          "timestampMs": 1795033177938,
+          "externalMessageId": "mid.TEST_1795033177933",
+          "deliveryStatus": "delivered"
+        },
+        {
+          "id": "msg-ai-1795033188533-883",
+          "threadId": "fb_test_psid_99",
+          "sender": "ai",
+          "text": "আসসালামু আলাইকুম আপু/ভাইয়া! স্বাগতম Ibraat's Collection-এ। 😊\n\nদুঃখিত, এই মুহূর্তে আমাদের লাইভ অনলাইন ক্যাটালগে পাঞ্জাবি বা শাড়ির কোনো স্টক দেখাচ্ছে না (সম্ভবত নতুন কালেকশন আপডেট হচ্ছে)। \n\nআপনি যদি জরুরি ভিত্তিতে বা সরাসরি স্টোর থেকে কোনো পাঞ্জাবি বা শাড়ি সম্পর্কে জানতে চান, তাহলে আমাদের স্টোর হটলাইন **01639201444** নাম্বারে কল করতে পারেন, অথবা আমাদের শোরুমে চলে আসতে পারেন (ঠিকানা: বসুমতি বাজার, ভাটারা, ঢাকা ১২১২)। \n\nআর যদি আমাদের কোনো চলমান ডেলিভারি চার্জ, কুপন অফার বা অর্ডার ট্র্যাকিং নিয়ে কিছু জানার থাকে, আমাকে বলুন—খুশি হয়ে সাহায্য করবো! 🌸",
+          "channel": "messenger",
+          "timestamp": "2026-11-18T20:19:48.533Z",
+          "timestampMs": 1795033188533,
+          "deliveryStatus": "saved_only",
+          "deliveryError": "Facebook Page Access Token যুক্ত করা হয়নি (শুধু অ্যাপ ইনবক্সে সেভ হয়েছে)।",
+          "matchedProductIds": [],
+          "createdOrder": null
+        }
+      ]
+    }
+  }
+}

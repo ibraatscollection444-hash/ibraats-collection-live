@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" width="240" height="60">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="50%" stop-color="#F3E5AB"/>
+      <stop offset="100%" stop-color="#AA771C"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(5, 5)">
+    <circle cx="25" cy="25" r="22" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+    <path d="M25 10 L30 22 L20 22 Z M18 24 L32 24 L30 38 L20 38 Z" fill="url(#goldGrad)"/>
+    <text x="60" y="30" font-family="Cinzel, serif" font-weight="700" font-size="20" fill="#111827" letter-spacing="1">IBRAAT'S</text>
+    <text x="60" y="45" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="10" fill="#AA771C" letter-spacing="3">COLLECTION</text>
+  </g>
+</svg>

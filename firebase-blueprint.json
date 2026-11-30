@@ -1,0 +1,252 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "User profile with role-based access control for customers and store admins",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "email": { "type": "string", "maxLength": 128 },
+        "displayName": { "type": "string", "maxLength": 100 },
+        "role": { "type": "string", "enum": ["customer", "admin"] },
+        "phoneNumber": { "type": "string", "maxLength": 20 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "email", "role"]
+    },
+    "Product": {
+      "title": "Product",
+      "description": "Store product with pricing, variants, stock, and promotional flags",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "name": { "type": "string", "maxLength": 200 },
+        "description": { "type": "string", "maxLength": 4000 },
+        "brand": { "type": "string", "maxLength": 100 },
+        "category": { "type": "string", "maxLength": 80 },
+        "regularPrice": { "type": "number" },
+        "salePrice": { "type": "number" },
+        "stockQuantity": { "type": "integer" },
+        "sku": { "type": "string", "maxLength": 60 },
+        "images": { "type": "array" },
+        "sizes": { "type": "array" },
+        "colors": { "type": "array" },
+        "weight": { "type": "string", "maxLength": 50 },
+        "status": { "type": "string", "enum": ["active", "inactive"] },
+        "featured": { "type": "boolean" },
+        "newArrival": { "type": "boolean" },
+        "discountPercentage": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "facebookPostId": { "type": "string", "maxLength": 150 },
+        "facebookPermalink": { "type": "string", "maxLength": 500 },
+        "facebookSyncedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "name", "category", "regularPrice", "stockQuantity"]
+    },
+    "Category": {
+      "title": "Category",
+      "description": "Product catalog category managed by administrators",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 80 },
+        "name": { "type": "string", "maxLength": 80 },
+        "nameBn": { "type": "string", "maxLength": 80 },
+        "slug": { "type": "string", "maxLength": 80 },
+        "image": { "type": "string", "maxLength": 500 },
+        "active": { "type": "boolean" },
+        "itemCount": { "type": "integer" }
+      },
+      "required": ["id", "name"]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "Customer order with Bangladeshi BDT pricing, delivery status, and timeline",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "orderNumber": { "type": "string", "maxLength": 50 },
+        "customerId": { "type": "string", "maxLength": 128 },
+        "customerName": { "type": "string", "maxLength": 100 },
+        "phone": { "type": "string", "maxLength": 25 },
+        "deliveryAddress": { "type": "string", "maxLength": 400 },
+        "city": { "type": "string", "maxLength": 80 },
+        "area": { "type": "string", "maxLength": 80 },
+        "postalCode": { "type": "string", "maxLength": 20 },
+        "deliveryCharge": { "type": "number" },
+        "discount": { "type": "number" },
+        "totalAmount": { "type": "number" },
+        "paymentMethod": { "type": "string", "enum": ["Cash on Delivery", "Online Payment"] },
+        "paymentStatus": { "type": "string", "enum": ["Pending", "Paid"] },
+        "orderStatus": { "type": "string", "enum": ["Pending", "Confirmed", "Processing", "Packed", "Shipped", "Delivered", "Cancelled", "Returned"] },
+        "aiHandled": { "type": "boolean" },
+        "placedVia": { "type": "string", "enum": ["storefront", "ai_chat"] },
+        "aiConfirmedAt": { "type": "string", "format": "date-time" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "customerId", "customerName", "phone", "totalAmount", "orderStatus"]
+    },
+    "Review": {
+      "title": "Review",
+      "description": "Verified product review and rating left by customers",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "productId": { "type": "string", "maxLength": 128 },
+        "userId": { "type": "string", "maxLength": 128 },
+        "userName": { "type": "string", "maxLength": 100 },
+        "rating": { "type": "integer" },
+        "comment": { "type": "string", "maxLength": 1000 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "productId", "userId", "rating", "comment"]
+    },
+    "Coupon": {
+      "title": "Coupon",
+      "description": "Discount vouchers and promotional codes",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 50 },
+        "code": { "type": "string", "maxLength": 30 },
+        "discountType": { "type": "string", "enum": ["percentage", "fixed"] },
+        "discountValue": { "type": "number" },
+        "minOrderAmount": { "type": "number" },
+        "active": { "type": "boolean" }
+      },
+      "required": ["id", "code", "discountType", "discountValue"]
+    },
+    "Banner": {
+      "title": "Banner",
+      "description": "Hero banner ads and campaign sliders",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 80 },
+        "title": { "type": "string", "maxLength": 150 },
+        "subtitle": { "type": "string", "maxLength": 200 },
+        "image": { "type": "string", "maxLength": 500 },
+        "active": { "type": "boolean" }
+      },
+      "required": ["id", "title", "image"]
+    },
+    "PhoneLookup": {
+      "title": "PhoneLookup",
+      "description": "Phone number to account mapping for Bangladesh mobile login",
+      "type": "object",
+      "properties": {
+        "phone": { "type": "string", "maxLength": 30 },
+        "email": { "type": "string", "maxLength": 128 },
+        "userId": { "type": "string", "maxLength": 128 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["phone", "email"]
+    },
+    "StoreSettings": {
+      "title": "StoreSettings",
+      "description": "Store configuration, delivery charges, contact info and payment settings",
+      "type": "object",
+      "properties": {
+        "storeName": { "type": "string", "maxLength": 150 },
+        "storeDescription": { "type": "string", "maxLength": 500 },
+        "currency": { "type": "string", "maxLength": 10 },
+        "phone": { "type": "string", "maxLength": 30 },
+        "email": { "type": "string", "maxLength": 128 },
+        "address": { "type": "string", "maxLength": 300 },
+        "insideDhakaDeliveryCharge": { "type": "number" },
+        "outsideDhakaDeliveryCharge": { "type": "number" },
+        "freeShippingThreshold": { "type": "number" },
+        "announcementText": { "type": "string", "maxLength": 300 },
+        "allowCashOnDelivery": { "type": "boolean" },
+        "allowOnlinePayment": { "type": "boolean" },
+        "logoUrl": { "type": "string" },
+        "logoStoragePath": { "type": "string", "maxLength": 200 },
+        "logoUpdatedAt": { "type": "string", "format": "date-time" },
+        "facebookIntegration": { "type": "object" },
+        "aiAutopilot": { "type": "object" },
+        "inboxChannels": { "type": "object" }
+      },
+      "required": ["storeName", "currency", "insideDhakaDeliveryCharge", "outsideDhakaDeliveryCharge"]
+    },
+    "AuditLog": {
+      "title": "AuditLog",
+      "description": "Administrative actions and AI proposals audit logs with rollback states",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "timestamp": { "type": "string", "format": "date-time" },
+        "action": { "type": "string", "maxLength": 100 },
+        "targetId": { "type": "string", "maxLength": 128 },
+        "targetName": { "type": "string", "maxLength": 150 },
+        "performedBy": { "type": "string", "maxLength": 128 },
+        "summary": { "type": "string", "maxLength": 500 },
+        "canRollback": { "type": "boolean" }
+      },
+      "required": ["id", "timestamp", "action", "performedBy", "summary"]
+    },
+    "InboxThread": {
+      "title": "InboxThread",
+      "description": "Unified omnichannel customer messaging thread across App Inbox, WhatsApp, and Facebook Messenger with AI auto-reply state",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "channel": { "type": "string", "enum": ["app", "whatsapp", "messenger"] },
+        "externalUserId": { "type": "string", "maxLength": 128 },
+        "customerName": { "type": "string", "maxLength": 120 },
+        "customerPhone": { "type": "string", "maxLength": 30 },
+        "lastMessageText": { "type": "string", "maxLength": 1000 },
+        "lastMessageAt": { "type": "string", "format": "date-time" },
+        "lastMessageMs": { "type": "integer" },
+        "lastSender": { "type": "string", "enum": ["customer", "ai", "admin"] },
+        "unreadCount": { "type": "integer" },
+        "aiAutoReply": { "type": "boolean" },
+        "status": { "type": "string", "enum": ["open", "resolved"] },
+        "messages": { "type": "array" }
+      },
+      "required": ["id", "channel", "customerName", "lastMessageAt", "status"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "User profile with role authentication"
+    },
+    "/phone_lookup/{phone}": {
+      "schema": "PhoneLookup",
+      "description": "Phone number mapping readable for mobile sign-in"
+    },
+    "/products/{productId}": {
+      "schema": "Product",
+      "description": "Catalog products readable by public, managed by admin"
+    },
+    "/categories/{categoryId}": {
+      "schema": "Category",
+      "description": "Product categories readable by public, managed by admin"
+    },
+    "/orders/{orderId}": {
+      "schema": "Order",
+      "description": "Order records created by customers, managed by customer owner and admins"
+    },
+    "/reviews/{reviewId}": {
+      "schema": "Review",
+      "description": "Reviews left by customers for products"
+    },
+    "/coupons/{couponId}": {
+      "schema": "Coupon",
+      "description": "Discount coupon codes managed by admin"
+    },
+    "/banners/{bannerId}": {
+      "schema": "Banner",
+      "description": "Promotional banners managed by admin"
+    },
+    "/settings/{settingId}": {
+      "schema": "StoreSettings",
+      "description": "Store settings including delivery charges and business details"
+    },
+    "/audit_logs/{logId}": {
+      "schema": "AuditLog",
+      "description": "Admin action and AI modification audit logs"
+    },
+    "/inbox_threads/{threadId}": {
+      "schema": "InboxThread",
+      "description": "Unified customer inbox conversations across App, WhatsApp, and Facebook Messenger"
+    }
+  }
+}

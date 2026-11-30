@@ -1,0 +1,19 @@
+{
+  "enabled": true,
+  "pageName": "𝑰𝒃𝒓𝒂𝒂𝒕’𝒔 𝑪𝒐𝒍𝒍𝒆𝒄𝒕𝒊𝒐𝒏",
+  "pageUrl": "https://www.facebook.com/share/1LvijMBfiA/",
+  "pageId": "105217161537541",
+  "publicStoreUrl": "",
+  "pageAccessToken": "",
+  "autoPostOnProductAdd": true,
+  "liveCatalogEnabled": true,
+  "syncedPosts": [
+    {
+      "productId": "verify-smoke",
+      "productName": "Test Silk Saree",
+      "syncedAt": "2026-11-30T19:27:48.812Z",
+      "method": "live_feed"
+    }
+  ],
+  "lastSyncAt": "2026-11-30T19:27:48.812Z"
+}

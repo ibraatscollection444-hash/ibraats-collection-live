@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="icGold512" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="50%" stop-color="#F5E7B2"/>
+      <stop offset="100%" stop-color="#996D12"/>
+    </linearGradient>
+    <linearGradient id="bgGrad512" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0B0F19"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect x="24" y="24" width="464" height="464" rx="116" fill="url(#bgGrad512)" stroke="url(#icGold512)" stroke-width="10"/>
+  <!-- Bag Handle -->
+  <path d="M180 200 C180 148 212 116 256 116 C300 116 332 148 332 200" stroke="url(#icGold512)" stroke-width="20" stroke-linecap="round" fill="none"/>
+  <!-- Bag Body -->
+  <path d="M136 200 L376 200 L356 384 C356 400 340 412 324 412 L188 412 C172 412 156 400 156 384 Z" stroke="url(#icGold512)" stroke-width="20" stroke-linejoin="round" fill="#182030"/>
+  <!-- Central Diamond -->
+  <path d="M256 260 L284 304 L256 348 L228 304 Z" fill="url(#icGold512)"/>
+</svg>
